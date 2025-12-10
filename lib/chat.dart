@@ -14,7 +14,7 @@ class _ChatPageState extends State<ChatPage> {
   List<String> msgs = [];
   bool _isLoading = false;
   String? _selectedModel;
-  final String apiKey = "AIzaSyDsg8gFYsBdiU_QN2zSEpCQXqs7J7s07Ss";
+  final String apiKey = "API_KEY is not mentioned due to security";
 
   @override
   void initState() {
